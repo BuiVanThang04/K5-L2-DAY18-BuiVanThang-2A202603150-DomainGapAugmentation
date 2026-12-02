@@ -1,0 +1,80 @@
+{
+  "name": "mix100",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Halving the daytime synthetic subset keeps the real examples more frequent and may raise AP50 on real images.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 87,
+  "labels": "64286eb1546d",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 5,
+        "fp": 13,
+        "ap50": 25.1,
+        "recall": 20.8,
+        "precision": 27.8
+      },
+      "car": {
+        "support": 108,
+        "tp": 64,
+        "fp": 18,
+        "ap50": 62.9,
+        "recall": 59.3,
+        "precision": 78.0
+      },
+      "all": {
+        "support": 132,
+        "tp": 69,
+        "fp": 31,
+        "ap50": 44.0,
+        "recall": 52.3,
+        "precision": 69.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Horizontal flips vary the side of the road where objects appear and may improve pedestrian recall.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

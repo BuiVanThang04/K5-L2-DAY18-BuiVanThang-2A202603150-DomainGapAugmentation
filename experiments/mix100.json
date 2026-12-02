@@ -1,0 +1,13 @@
+{
+  "note": "Halving the daytime synthetic subset keeps the real examples more frequent and may raise AP50 on real images.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

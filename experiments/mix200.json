@@ -1,0 +1,13 @@
+{
+  "note": "Daytime CARLA frames resemble the lighting of the real training roads. Mixing 200 should improve coverage of cars and pedestrians.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
